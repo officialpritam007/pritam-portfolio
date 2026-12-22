@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Pritam — Developer &amp; Creator | Portfolio</title>
+<meta name="description" content="Pritam is a developer and creator from West Bengal, India with 4 years of work experience in web design, frontend development, app development, photography, videography and video editing. Explore 41 projects.">
+<meta name="theme-color" content="#14100c">
+<meta property="og:title" content="Pritam — Developer &amp; Creator">
+<meta property="og:description" content="41 projects. 4 years of experience. Websites, apps, cartoon content and video — designed and built by Pritam.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314100c'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' fill='%23e8b04b' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,900;1,9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" id="scrollProgress" aria-hidden="true"></div>
+
+<header class="nav" id="topNav">
+  <a class="brand" href="#top" aria-label="Pritam home">
+    <span class="brand-mark">P</span>
+    <span class="brand-text">Pritam<em>Developer &amp; Creator</em></span>
+  </a>
+  <nav class="nav-links" aria-label="Primary">
+    <a href="#work">Work</a>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#reviews">Reviews</a>
+  </nav>
+  <a class="nav-cta" href="#contact">Start a project</a>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow reveal"><span class="dot"></span> West Bengal, India · Working worldwide, remote</p>
+      <h1 class="reveal">I build websites<br>people <span class="accent-i">remember</span>,<br>apps people keep.</h1>
+      <p class="hero-sub reveal">I am Pritam — <span class="role-wrap"><span id="roleWord">web designer</span></span> with
+        <strong>4 years of work experience</strong> across design, development, photography and film.
+        Every project below is real, finished work. Tap any card to open it.</p>
+      <div class="hero-actions reveal">
+        <a class="btn btn-dark" href="#work">Explore 41 projects</a>
+        <a class="btn btn-ghost" href="#contact">Book a project</a>
+      </div>
+      <ul class="hero-stats reveal">
+        <li><strong data-count="41">0</strong><span>Projects built</span></li>
+        <li><strong data-count="4">0</strong><span>Years experience</span></li>
+        <li><strong data-count="6">0</strong><span>Services offered</span></li>
+      </ul>
+    </div>
+    <div class="hero-visual reveal" aria-hidden="true">
+      <figure class="hero-card hero-card-main">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900&q=80&auto=format&fit=crop" alt="" fetchpriority="high">
+        <figcaption>Design · Code · Film</figcaption>
+      </figure>
+      <figure class="hero-card hero-card-side">
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=600&q=80&auto=format&fit=crop" alt="" loading="lazy">
+      </figure>
+      <div class="hero-badge">
+        <svg viewBox="0 0 100 100" class="badge-ring">
+          <defs><path id="badgeCircle" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs>
+          <text><textPath href="#badgeCircle">OPEN FOR PROJECTS · OPEN FOR PROJECTS · </textPath></text>
+        </svg>
+        <span class="badge-core">P</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track" id="marqueeTrack">
+      <span>Web Design</span><i></i><span>Frontend Development</span><i></i><span>App Development</span><i></i>
+      <span>Photography</span><i></i><span>Videography</span><i></i><span>Video Editing</span><i></i>
+      <span>Cartoon Content</span><i></i><span>Motion Design</span><i></i>
+    </div>
+  </div>
+
+  <!-- WORK -->
+  <section class="section" id="work">
+    <div class="section-head reveal">
+      <p class="eyebrow">Selected work</p>
+      <h2>41 projects.<br><span class="accent-i">Every one opens.</span></h2>
+      <p class="section-sub">Luxury websites, apps, cartoon series and films — filter by type or search by name, then tap a card to see the full project.</p>
+    </div>
+
+    <div class="work-tools reveal">
+      <div class="filters" role="tablist" aria-label="Filter projects">
+        <button class="filter is-active" data-filter="all" role="tab" aria-selected="true">All <b id="countAll"></b></button>
+        <button class="filter" data-filter="web" role="tab" aria-selected="false">Websites <b id="countWeb"></b></button>
+        <button class="filter" data-filter="app" role="tab" aria-selected="false">Apps &amp; Cartoon <b id="countApp"></b></button>
+        <button class="filter" data-filter="video" role="tab" aria-selected="false">Video &amp; Content <b id="countVideo"></b></button>
+      </div>
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" id="projectSearch" placeholder="Search projects" aria-label="Search projects">
+      </label>
+    </div>
+
+    <p class="work-count" id="workCount" aria-live="polite"></p>
+    <div class="grid" id="projectGrid"></div>
+    <p class="work-empty" id="workEmpty" hidden>No project matches that search. Clear the search to see all 41 projects.</p>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section section-dark" id="services">
+    <div class="section-head reveal">
+      <p class="eyebrow eyebrow-light">Services &amp; pricing</p>
+      <h2>Clear work.<br><span class="accent-i">Clear prices.</span></h2>
+      <p class="section-sub">Starting prices in Indian rupees. Final quote depends on scope — confirmed with you before work begins.</p>
+    </div>
+    <div class="services">
+      <article class="service reveal">
+        <span class="service-num">01</span>
+        <h3>Landing Page</h3>
+        <p>One high-converting page with premium design, animation and a working enquiry form.</p>
+        <p class="price">from <strong>₹2,999</strong></p>
+        <button class="service-book" data-service="Landing Page">Book this</button>
+      </article>
+      <article class="service reveal">
+        <span class="service-num">02</span>
+        <h3>Business Website</h3>
+        <p>Complete multi-section website with services, gallery, booking and Google-ready SEO basics.</p>
+        <p class="price">from <strong>₹6,999</strong></p>
+        <button class="service-book" data-service="Business Website">Book this</button>
+      </article>
+      <article class="service reveal">
+        <span class="service-num">03</span>
+        <h3>Frontend Development</h3>
+        <p>Pixel-perfect, fast, mobile-first frontend built from your design or reference.</p>
+        <p class="price">from <strong>₹4,999</strong></p>
+        <button class="service-book" data-service="Frontend Development">Book this</button>
+      </article>
+      <article class="service reveal">
+        <span class="service-num">04</span>
+        <h3>Shorts &amp; Reels Editing</h3>
+        <p>Hook-first editing with captions, sound design and platform-ready exports.</p>
+        <p class="price">from <strong>₹499</strong> / video</p>
+        <button class="service-book" data-service="Shorts and Reels Editing">Book this</button>
+      </article>
+      <article class="service reveal">
+        <span class="service-num">05</span>
+        <h3>Animated Cartoon Short</h3>
+        <p>Original animated episode with moving characters, voices, subtitles and thumbnail.</p>
+        <p class="price">from <strong>₹999</strong> / episode</p>
+        <button class="service-book" data-service="Animated Cartoon Short">Book this</button>
+      </article>
+      <article class="service reveal">
+        <span class="service-num">06</span>
+        <h3>Photo &amp; Video</h3>
+        <p>Photography, videography and full post-production for brands and events.</p>
+        <p class="price"><strong>Custom</strong> quote</p>
+        <button class="service-book" data-service="Photo and Video">Book this</button>
+      </article>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="about-copy reveal">
+      <p class="eyebrow">About Pritam</p>
+      <h2>Student by day.<br><span class="accent-i">Builder always.</span></h2>
+      <p>I am a student and developer from West Bengal, India, with 4 years of hands-on work experience.
+        I design and build websites and apps, shoot photo and video, edit film, and run an animated
+        cartoon channel across YouTube, Facebook and Instagram.</p>
+      <p>My standard is simple: premium look, real photography, working buttons, fast on a phone,
+        and nothing left blank. If a client opens the page, it should feel expensive.</p>
+      <ul class="skills">
+        <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>TypeScript</li><li>React</li>
+        <li>Kotlin</li><li>Java</li><li>Dart</li><li>Node.js</li><li>Python</li>
+        <li>PHP</li><li>SQL</li><li>Supabase</li><li>Video Editing</li><li>Motion Design</li>
+      </ul>
+    </div>
+    <div class="about-panel reveal">
+      <div class="panel-row"><span>Based in</span><strong>West Bengal, India</strong></div>
+      <div class="panel-row"><span>Experience</span><strong>4 years</strong></div>
+      <div class="panel-row"><span>Projects</span><strong>41 and counting</strong></div>
+      <div class="panel-row"><span>Working style</span><strong>Remote, worldwide</strong></div>
+      <div class="panel-row"><span>Channels</span><strong>@officialpritam.07</strong></div>
+      <a class="btn btn-dark panel-cta" href="#contact">Work with me</a>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section reviews" id="reviews">
+    <div class="section-head reveal">
+      <p class="eyebrow">Reviews</p>
+      <h2>Worked with me.<br><span class="accent-i">Say it here.</span></h2>
+      <div class="count-pills">
+        <span><strong>41</strong> projects</span>
+        <span><strong>4</strong> years experience</span>
+        <span><strong>6</strong> services</span>
+      </div>
+      <p class="section-sub">Reviews are sent to Pritam first and published after a quick check, so every review on this page stays genuine.</p>
+    </div>
+
+    <form class="review-form reveal" id="reviewForm">
+      <div class="stars" id="starRow" role="radiogroup" aria-label="Your rating">
+        <button type="button" class="star" data-value="1" aria-label="1 star">★</button>
+        <button type="button" class="star" data-value="2" aria-label="2 stars">★</button>
+        <button type="button" class="star" data-value="3" aria-label="3 stars">★</button>
+        <button type="button" class="star" data-value="4" aria-label="4 stars">★</button>
+        <button type="button" class="star" data-value="5" aria-label="5 stars">★</button>
+        <span class="star-label" id="starLabel">Tap to rate</span>
+      </div>
+      <div class="form-grid">
+        <label>Your name
+          <input type="text" id="reviewName" required maxlength="60" placeholder="Your name" autocomplete="name">
+        </label>
+        <label>Project or service
+          <input type="text" id="reviewProject" maxlength="80" placeholder="Example: Business Website">
+        </label>
+      </div>
+      <label>Your review
+        <textarea id="reviewText" required rows="4" maxlength="600" placeholder="Write your review"></textarea>
+      </label>
+      <div class="form-actions">
+        <button type="submit" class="btn btn-dark">Send review</button>
+        <button type="button" class="btn btn-ghost" id="reviewCopy">Copy review</button>
+      </div>
+      <p class="form-note" id="reviewNote" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section-dark contact" id="contact">
+    <div class="section-head reveal">
+      <p class="eyebrow eyebrow-light">Contact</p>
+      <h2>Have a project<br><span class="accent-i">in mind.</span></h2>
+      <p class="section-sub">Tell me what you need. The form opens your email app with everything filled in.</p>
+    </div>
+    <form class="contact-form reveal" id="contactForm">
+      <div class="form-grid">
+        <label>Your name
+          <input type="text" id="contactName" required maxlength="60" placeholder="Your name" autocomplete="name">
+        </label>
+        <label>Service
+          <select id="contactService">
+            <option>Landing Page</option>
+            <option selected>Business Website</option>
+            <option>Frontend Development</option>
+            <option>Shorts and Reels Editing</option>
+            <option>Animated Cartoon Short</option>
+            <option>Photo and Video</option>
+            <option>Something else</option>
+          </select>
+        </label>
+      </div>
+      <label>Project details
+        <textarea id="contactMessage" required rows="4" maxlength="800" placeholder="What should I build for you"></textarea>
+      </label>
+      <div class="form-actions">
+        <button type="submit" class="btn btn-gold">Send by email</button>
+        <button type="button" class="btn btn-ghost-light" id="contactCopy">Copy message</button>
+      </div>
+      <p class="form-note" id="contactNote" aria-live="polite"></p>
+    </form>
+    <ul class="socials reveal">
+      <li><a href="mailto:officialpritam07@gmail.com">Email<span>officialpritam07@gmail.com</span></a></li>
+      <li><a href="https://github.com/officialpritam007" target="_blank" rel="noopener">GitHub<span>officialpritam007</span></a></li>
+      <li><a href="https://www.instagram.com/officialpritam.07" target="_blank" rel="noopener">Instagram<span>@officialpritam.07</span></a></li>
+      <li><a href="https://www.youtube.com/@officialpritam.07" target="_blank" rel="noopener">YouTube<span>@officialpritam.07</span></a></li>
+      <li><a href="https://www.facebook.com/officialpritam.07" target="_blank" rel="noopener">Facebook<span>@officialpritam.07</span></a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="footer">
+  <span>© <span id="year"></span> Pritam. Designed and built by Pritam.</span>
+  <a href="#top">Back to top</a>
+</footer>
+
+<!-- Mobile bottom navigation -->
+<nav class="bottom-nav" aria-label="Mobile">
+  <a href="#work"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg>Work</a>
+  <a href="#services"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg>Services</a>
+  <a href="#reviews"><svg viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.8-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.4l6.1-.8z"/></svg>Reviews</a>
+  <a href="#contact"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Contact</a>
+</nav>
+
+<!-- Project viewer -->
+<div class="viewer" id="viewer" hidden role="dialog" aria-modal="true" aria-labelledby="viewerTitle">
+  <div class="viewer-backdrop" id="viewerBackdrop"></div>
+  <article class="viewer-sheet">
+    <button class="viewer-close" id="viewerClose" aria-label="Close project">
+      <svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg>
+    </button>
+    <figure class="viewer-media">
+      <img id="viewerImg" src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=900&q=80&auto=format&fit=crop" alt="">
+      <span class="viewer-index" id="viewerIndex"></span>
+    </figure>
+    <div class="viewer-body">
+      <p class="viewer-cat" id="viewerCat"></p>
+      <h3 id="viewerTitle"></h3>
+      <p class="viewer-desc" id="viewerDesc"></p>
+      <ul class="viewer-tags" id="viewerTags"></ul>
+      <div class="viewer-actions">
+        <a class="btn btn-dark" id="viewerLink" href="#" target="_blank" rel="noopener" hidden>Open live project</a>
+        <button class="btn btn-ghost" id="viewerWant">I want one like this</button>
+      </div>
+      <div class="viewer-nav">
+        <button id="viewerPrev" aria-label="Previous project">← Prev</button>
+        <button id="viewerNext" aria-label="Next project">Next →</button>
+      </div>
+    </div>
+  </article>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
